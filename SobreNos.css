@@ -1,0 +1,153 @@
+body{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+.DivPrincipal{
+    width: 100%;
+    height: 145vh;
+    display: grid;
+    grid-template-rows: 20% 35% 35% 35% 20%;
+}
+.DivTituloSobreNos{
+    background-image: linear-gradient(to bottom, #151126, #5F4FA8);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.TituloSobreNos{
+    font-size: 35px;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+.SetaVoltar{
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    left: 4%;
+    top: 10%;
+}
+.DivComoComeçou{
+    background-color: #5F4FA8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivFundoComoComeçou{
+    width: 55%;
+    height: 85%;
+    background-color: #4E3F8C;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 55% 45%;
+}
+.DivTextoComoComeçou{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.TituloComoComeçou{
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+}
+.TextoComoComeçou{
+    font-size: 17px;
+    color: white;
+    font-weight: 600;
+    width: 450px;
+}
+.DivImagemComoComeçamos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ImagemComoComeçamos{
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.DivNossaEvolução{
+    background-color: #5F4FA8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivFundoNossaEvolução{
+    width: 55%;
+    height: 85%;
+    background-color: #4E3F8C;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+.DivAtualmente{
+    background-image: linear-gradient(to top, #151126, #5F4FA8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivRedesSociais{
+    border-right: solid 1px black;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+    border-left: solid 1px black;
+}
+.DivSobreNos{
+    border-right: solid 1px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+.IconesRodape{
+    width: 40px;
+    height: 40px;
+    border: solid 1px white;
+    border-radius: 7px;
+}
+.DivIconesRodape{
+    width: 50%;
+    height: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+.TituloRedesSociais{
+    font-size: 22px;
+    color: #9C9C9C;
+    font-weight: 600;
+    margin-top: 6%;
+}
+.IconesSobreNos{
+    width: 40px;
+    height: 40px;
+}
+.TextoSobreNos{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 2%;
+}
+.DivTextoSobreNos{
+    width: 40%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.DivRodape{
+    position: relative;
+    width: 100%;
+    height: 20vh;
+    background-color: #352576;
+    border-top: solid 1px;
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+}

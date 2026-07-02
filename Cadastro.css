@@ -1,0 +1,164 @@
+body{
+    margin: 0;
+    background-color: #4E3F8C;
+    font-family: "Inter", sans-serif;
+}
+.DivPrincipal{
+    background-image: url(Desktop33.png);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.SetaVoltar{
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    left: 2%;
+    top: 3%;
+}
+.DivLogin{
+    width: 60%;
+    height: 85%;
+    background-color: #4E3F8C;
+    border-radius: 25px;
+    display: grid;
+    grid-template-rows: 16.6% 16.6% 16.6% 16.6% 16.6% 16.6%;
+}
+.DivTitulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.TituloLogin{
+    font-size: 40px;
+    color: white;
+    font-weight: 600;
+}
+.FormsLogin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.TextoLogin{
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    width: 59%;
+}
+.FormsTamanho{
+    width: 60%;
+    height: 40%;
+    background-color: transparent;
+    border-radius: 15px;
+    border: 2px solid white;
+}
+.Forms{
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+}
+.Forms::placeholder{
+    color: #6E6B6B;
+    font-size: 18px;
+}
+.BotaoLogin{
+    width: 30%;
+    height: 40%;
+    background-color: #7ED957;
+    border-radius: 25px;
+    border: 2px solid black;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+.DivBotao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivTextoCadastro{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.TextoCadastro{
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    margin-right: 7px;
+}
+.LinkCadastro{
+    font-size: 18px;
+    color: #7ED957;
+    font-weight: 600;
+    margin-top: 18px;
+}
+.DivRodape{
+    width: 100%;
+    height: 20vh;
+    background-color: #352576;
+    border-top: solid 1px;
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+}
+.DivRedesSociais{
+    border-right: solid 1px black;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+    border-left: solid 1px black;
+}
+.DivSobreNos{
+    border-right: solid 1px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+.IconesRodape{
+    width: 40px;
+    height: 40px;
+    border: solid 1px white;
+    border-radius: 7px;
+}
+.DivIconesRodape{
+    width: 50%;
+    height: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+.TituloRedesSociais{
+    font-size: 22px;
+    color: #9C9C9C;
+    font-weight: 600;
+    margin-top: 6%;
+}
+.IconesSobreNos{
+    width: 40px;
+    height: 40px;
+}
+.TextoSobreNos{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 2%;
+}
+.DivTextoSobreNos{
+    width: 40%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

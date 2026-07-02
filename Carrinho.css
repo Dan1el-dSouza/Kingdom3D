@@ -1,0 +1,406 @@
+body{
+    margin: 0;
+    background-color: #4E3F8C;
+    font-family: "Inter", sans-serif;
+}
+
+.DivPrincipal{
+    width: 100%;
+    height: 120vh;
+    display: grid;
+    grid-template-columns: 6% 94%;
+
+}
+.DivEsquerda{
+    background-color: #4E3F8C;
+    height: 100vh;
+    width: 100%;
+    position: sticky;
+    top: 0%;
+    border-right: solid 1px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+}
+.DivDireita{
+    height: 101vh;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 8% 92%;
+}
+.DivForms:hover .Lupa{
+    opacity: 0%;
+}
+.DivBusca{
+    background-color: #4E3F8C;
+    height: 8vh;
+    width: 99.95%;
+    top: 0%;
+    position: sticky;
+    border-bottom: solid 1px;
+    border-left: solid 1px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+}
+.DivDosProdutos{
+    background-color: #5F4FA8;
+    height: 93vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.DivRodape{
+    width: 100%;
+    height: 20vh;
+    background-color: #352576;
+    border-top: solid 1px;
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+}
+.Logo{
+    width: 100%;
+    height: 22%;
+    object-fit: cover;
+}
+.PartePrincipal{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    flex-direction: column;
+}
+.Icone{
+    width: 38%;
+    height: 7%;
+    object-fit: cover;
+    filter: brightness(100);
+}
+.Gear{
+    margin-bottom: 20%;
+    width: 45%;
+    height: 7%;
+    object-fit: cover;
+}
+.DivIcone{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.AIcone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.FormsBuscar{
+    width: 100%;
+    height: 70%;
+    margin-left: 1%;
+}
+.Buscar{
+    width: 100%;
+    height: 70%;
+    border-radius: 25px;
+    background-color: transparent;
+    border: solid 2px white;
+    font-size: 17px;
+    color: white;
+}
+.Buscar::placeholder{
+    font-size: 17px;
+    color: white;
+}
+.Lupa{
+    width: 10%;
+    height: 40%;
+    position: absolute;
+    left: -1%;
+    top: 22%;
+}
+.DivForms{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.DivPerfil{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.IconePerfil{
+    width: 65%;
+    height: 100%;
+}
+.SetaPraBaixo{
+    width: 25%;
+    height: 40%;
+    position: absolute;
+    right: 29%;
+    top: 30%;
+}
+.DivRedesSociais{
+    border-left: solid 1px black;
+    border-right: solid 1px black;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+}
+.DivSobreNos{
+    border-right: solid 1px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+.IconesRodape{
+    width: 40px;
+    height: 40px;
+    border: solid 1px white;
+    border-radius: 7px;
+}
+.DivIconesRodape{
+    width: 50%;
+    height: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+.TituloRedesSociais{
+    font-size: 22px;
+    color: #9C9C9C;
+    font-weight: 600;
+    margin-top: 6%;
+}
+.IconesSobreNos{
+    width: 40px;
+    height: 40px;
+}
+.TextoSobreNos{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 2%;
+}
+.DivTextoSobreNos{
+    width: 40%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.DivDoCarrinho{
+    display: grid;
+    grid-template-columns: auto 20%;
+}
+.DivParteDosProdutos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.FundoDosProdutosCarrinho{
+    width: 80%;
+    height: 80%;
+    background-color: #4E3F8C;
+    border-radius: 25px;
+    display: grid;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+    grid-template-columns: 10% auto;
+    grid-template-rows: 7% 27% 1% 27% 1% 27% 1% auto;
+}
+.Check{
+    width: 45px;
+    height: 45px;
+    border: 2px solid;
+    border-radius: 7px;
+}
+.DivCheck{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivTituloCarrinho{
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+}
+.TituloCarrinho{
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    margin-left: 10px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.DivProdutoParaComprar{
+    display: grid;
+    grid-template-columns: 30% 50% 20%;
+}
+.ImgProdutoCarrinho1{
+    width: 75%;
+    height: 75%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.DivImagemProduto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-position: bottom;
+}
+.DivTextoDosProdutosDoCarrinho{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.TextoDosProdutosDoCarrinho{
+    font-size: 17px;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.DivQuantidadeProduto{
+    width: 15%;
+    height: 14%;
+    border: 1px solid white;
+    border-radius: 25px;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.MaisEmenos{
+    width: 15px;
+    height: 15px;
+    font-weight: 600;
+}
+.TextoQuantidade{
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+}
+.DivExcluirProduto{
+    width: 17%;
+    height: 15%;
+    border: 1px solid white;
+    border-radius: 25px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.Lixo{
+    width: 17px;
+    height: 17px;
+}
+.TextoExcluir{
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-left: 2px;
+}
+.DivPrecoProdutoCarrinho{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.TextoPrecoCarrinho{
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+}
+.DivLinha{
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+}
+.Linha{
+    width: 90%;
+    color: white;
+}
+.CheckVazio{
+    width: 45px;
+    height: 45px;
+    border: 2px solid;
+    border-radius: 7px;
+}
+.DivPreçoTotal{
+    grid-column: 1/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.TextoPrecoTotal{
+    margin: 0px;
+    color: white;
+    font-weight: 600;
+    font-size: 17px;
+}
+.DivPreçoApagar{
+    width: 90%;
+    height: 20%;
+    background-color: #4E3F8C;
+    border-radius: 25px;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+    display: grid;
+    grid-template-rows: 70% 30%;
+}
+.DivDivPreçoApagar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.TextoPrecoPagar{
+    margin: 0px;
+    color: white;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.DivTextoPrecoPagar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.DivBotaoPagar{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.BotaoPagaer{
+    width: 80%;
+    height: 60%;
+    border: 1px solid black;
+    background-color: #7ED957;
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+.CheckPagar{
+    width: 25px;
+    height: 25px;
+}
+.TextoBotaoPagar{
+    font-size: 17px;
+    color: black;
+    font-weight: 600;
+}
